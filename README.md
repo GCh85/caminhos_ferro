@@ -1,4 +1,4 @@
-# 🚂 API Caminhos de Ferro
+# 🚂 Sistema de gestão de Caminhos de Ferro
 
 [![Java](https://img.shields.io/badge/Java-22-ED8B00?style=flat&logo=openjdk)](https://www.java.com/)
 [![Maven](https://img.shields.io/badge/Maven-3.9-C71A36?style=flat&logo=apache-maven)](https://maven.apache.org/)
@@ -363,7 +363,7 @@ Projeto académico desenvolvido para a **UC00603 - Programação Orientada a Obj
 
 ## 👥 Autores
 
-- **Gonalo** - [@GCh85](https://github.com/GCh85)
+- **Goncalo** - [@GCh85](https://github.com/GCh85)
 
 ---
 
